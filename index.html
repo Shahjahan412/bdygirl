@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Shah! 🎉</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #FFE5EC 0%, #FFC2D4 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        body::before {
+            content: '🧸';
+            position: fixed;
+            font-size: 80px;
+            opacity: 0.15;
+            top: 10%;
+            left: 5%;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        body::after {
+            content: '🧸';
+            position: fixed;
+            font-size: 60px;
+            opacity: 0.15;
+            bottom: 15%;
+            right: 8%;
+            animation: float 5s ease-in-out infinite reverse;
+        }
+
+        .teddy-decoration {
+            position: fixed;
+            font-size: 50px;
+            opacity: 0.2;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .teddy1 { top: 20%; left: 10%; }
+        .teddy2 { top: 40%; right: 12%; animation-delay: 1s; }
+        .teddy3 { bottom: 25%; left: 8%; animation-delay: 2s; }
+        .teddy4 { top: 60%; left: 15%; font-size: 40px; animation-delay: 1.5s; }
+        .teddy5 { top: 35%; right: 5%; font-size: 45px; animation-delay: 0.5s; }
+        .teddy6 { bottom: 40%; right: 10%; font-size: 55px; animation-delay: 2.5s; }
+
+        .container {
+            max-width: 800px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 50px 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            position: relative;
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .teddy-bears {
+            position: absolute;
+            width: 100%;
+            top: -60px;
+            left: 0;
+            right: 0;
+            font-size: 40px;
+            text-align: center;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .teddy-inline {
+            display: inline-block;
+            font-size: 30px;
+            margin: 0 10px;
+            animation: heartbeat 2s ease-in-out infinite;
+        }
+
+        .balloons {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            right: 0;
+            font-size: 35px;
+            letter-spacing: 15px;
+            animation: float 3s ease-in-out infinite 0.5s;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .title {
+            font-size: 48px;
+            color: #667eea;
+            margin-bottom: 10px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .subtitle {
+            font-size: 24px;
+            color: #764ba2;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+
+        .photo-gallery {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        .photo-frame {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 6px solid #667eea;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            position: relative;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease;
+        }
+
+        .photo-frame:hover {
+            transform: scale(1.05);
+        }
+
+        .photo-frame.together {
+            width: 250px;
+            height: 250px;
+            border-color: #e74c3c;
+            border-width: 8px;
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .photo-placeholder {
+            color: white;
+            font-size: 14px;
+          
+            
+            text-align: center;
+        }
+
+        .photo-label {
+            text-align: center;
+            margin-top: 10px;
+            font-size: 14px;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .wish-text {
+            font-size: 20px;
+            color: #333;
+            line-height: 1.8;
+            margin: 30px 0;
+            padding: 0 20px;
+        }
+
+        .quote-section {
+            background: linear-gradient(135deg, #ffeaa7, #fdcb6e);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .quote-text {
+            font-size: 18px;
+            color: #2d3436;
+            font-style: italic;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .motivation-section {
+            background: linear-gradient(135deg, #a29bfe, #6c5ce7);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px 0;
+            color: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .motivation-title {
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .motivation-text {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .heart {
+            color: #e74c3c;
+            font-size: 30px;
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.2);
+            }
+        }
+
+        .signature {
+            font-size: 20px;
+            color: #667eea;
+            margin-top: 30px;
+            font-style: italic;
+        }
+
+        .sparkles {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 30px;
+            animation: twinkle 2s ease-in-out infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.3;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="teddy-decoration teddy1">🧸</div>
+    <div class="teddy-decoration teddy2">🧸</div>
+    <div class="teddy-decoration teddy3">🧸</div>
+    <div class="teddy-decoration teddy4">🧸</div>
+    <div class="teddy-decoration teddy5">🧸</div>
+    <div class="teddy-decoration teddy6">🧸</div>
+    
+    <div class="container">
+        <div class="teddy-bears">🧸 🧸 🧸</div>
+        <div class="balloons">🎈🎈🎈</div>
+        <div class="sparkles">✨</div>
+        
+        <h1 class="title">Happy Birthday Shah! 🎂</h1>
+        <p class="subtitle">To My Dearest Shahjahan</p>
+
+        <div class="photo-gallery">
+            <div>
+                <div class="photo-frame">
+                    <div class="photo-placeholder">
+                      
+                        <img src="shah1pic.jpg" alt="">
+                    </div>
+                </div>
+                <div class="photo-label">Shah 💜</div>
+            </div>
+
+            <div>
+                <div class="photo-frame together">
+                    <div class="photo-placeholder">
+                      
+                        <img src="shah2pic.jpg" alt="">
+                    </div>
+                </div>
+                <div class="photo-label">Together Always 💕</div>
+            </div>
+
+            <div>
+                <div class="photo-frame">
+                    <div class="photo-placeholder">
+                       
+                        <img src="shah3.jpg" alt="">
+                    </div>
+                </div>
+                <div class="photo-label">Shah 💜</div>
+            </div>
+        </div>
+
+        <div class="wish-text">
+            Happy Birthday to the most amazing person in my life! Shah, your childlike wonder and pure heart make every moment we spend together magical. The way you get shy over little things, your adorable tone when you speak — these are the precious gifts that brighten my world. With you, all my worries fade away, and I'm left with nothing but pure joy and peace. 🌟
+        </div>
+
+        <div class="quote-section">
+            <p class="quote-text">
+                "Your childish charm hides a brilliant mind, and your shy smile holds the power to heal any heart. That's the beautiful paradox that makes you irreplaceable in my life."
+            </p>
+            <p class="heart">❤</p>
+        </div>
+
+        <div class="motivation-section">
+            <h2 class="motivation-title">For My Smart & Beautiful Shah</h2>
+            <p class="motivation-text">
+                ✨ <strong>Chase every dream fearlessly, for behind that innocent smile lies a mind capable of conquering mountains. No goal is too big when you have a heart as determined as yours.</strong>
+                <br><br>
+                💫 <strong>Remember, in every step you take toward success, I'll be right there beside you — celebrating your victories, lifting you through challenges, and reminding you that you're never alone on this journey.</strong>
+            </p>
+        </div>
+
+        <div class="wish-text">
+            You're not just smart and mature; you're a perfect blend of wisdom and wonder. Never lose that beautiful childishness that makes you who you are. Keep shining, keep dreaming, and keep being the incredible person who makes my life complete.
+        </div>
+
+        <p class="signature">
+            Forever by your side,<br>
+            Your Best Friend <span class="heart">❤</span>
+        </p>
+
+        <div style="margin-top: 30px; font-size: 40px;">
+            🎉 🎁 🎊 🎂 🎈
+        </div>
+
+        <div style="margin-top: 20px; font-size: 24px; color: #e74c3c; font-weight: bold;">
+            Best Friends Forever 💕
+        </div>
+    </div>
+</body>
+</html>
